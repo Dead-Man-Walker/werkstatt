@@ -2,7 +2,7 @@
 
 Private Projekte (Möbelbau, Basteln, Planungen), ein Ordner je Projekt. Sync über `/basesync`.
 
-- [kupferspuele](kupferspuele/README.md) — Gehämmerte Kupferspüle innen 600 × 440 × 150 mm, Bauplan v1 zur Vorlage; Preisvergleich v1 für Kaufblech 1000 × 850 in 1,0/1,5 mm, Materialzustand/Versand offen
+- [kupferspuele](kupferspuele/README.md) — Gehämmerte Kupferspüle innen ca. 600 × 440 × 150 mm, Textentwurf v3 mit drei Bodenvarianten; Variantenwahl/Abwicklung/Ablaufprodukt offen, Zeichnungen v1 historisch
 
 - [spiegelregal](spiegelregal/README.md) — Wandspiegel mit Regalspalte und Tür fürs Bad, Fertigungszeichnung v4 (Spiegel im Falz), Oberfläche Beize offen
 - [rucksack-reissverschluss](rucksack-reissverschluss/README.md) — Salewa Urban 22, beide Spiral-RV selbst ersetzen, Recherche v1
