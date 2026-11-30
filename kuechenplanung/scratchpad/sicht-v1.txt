@@ -1,0 +1,13 @@
+Sichtprüfung v1, Endrender scratchpad/v1.png; Original scratchpad/original.png selbst angesehen.
+PASS Grundmaß: Raum 4,24 × 3,14 m; SVG-Innenkontur x=150..574/y=140..454 bei 100 px/m.
+PASS Fenster: Nord x=1,32..3,00 m, blau; Hochschränke beginnen bei x=3,00 m.
+PASS Türen/Flur: West y=2,17..3,08 m nach innen, Süd x=1,72..2,56 m nach außen, Ost y=1,99..2,90 m nach außen; übrige Wand geschlossen.
+PASS Türschwenk: West-Schwenk x=0..0,91/y=2,17..3,08 m ohne Möbel; Westzeile endet bei y=1,80 m.
+PASS Möbelmaße: 60er Module, 60 cm Tiefe; 4 cm Rest an Ostwand als Entwurfsmaß.
+PASS Gassenbreite: Nordfront bis Südwand 2,54 m, Westfront bis Ostwand 3,64 m; Türen bleiben frei.
+PASS Funktionen: Kochfeld links, Spüle am Fenster als Annahme, Kühl-/Vorratshochschränke nordöstlich.
+PASS Ehrliche Annahmen: Anschlüsse/Brüstung ungeprüft; keine Montagefähigkeit behauptet.
+PASS Rendering: Text und Türen in zweiter Vorschau lesbar; Maßstab und Farblegende sichtbar.
+PASS Iteration: Erster Render hatte Westplatten-Label neben der Spüle und Kochfeld-Label ohne klare Zuordnung; beide Labels verschoben, erneut gerendert und angesehen.
+Nachtrag 30.11.2026: Frühere Türabnahme überholt; Original-SVG zeigt Osttür in Küche und Südtür rechts angeschlagen. v1.svg/v1.txt mit apply_patch berichtigt; rsvg-convert -w 1200 v1.svg -o scratchpad/v1.png erneut ausgeführt, Vorschau angesehen.
+PASS Gegenprobe nach Korrektur: Ostbogen links der Ostwand, Südbogen mit rechtem Anschlag; beide schwenkfrei, Labels/Quelle lesbar; Möbel und freie Fläche unverändert.

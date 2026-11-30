@@ -1,0 +1,15 @@
+Idee: Gerade Nordzeile mit kompaktem verschiebbarem Arbeitstisch ohne Anschlüsse; keine vollwertige Kücheninsel, kein Sitzplatz.
+Raum: 4,24 × 3,14 m licht; x von links, y von oben; alle Möbelmaße Entwurf.
+Nord y=0,00–0,60 m: x=0,00–0,60 freie Platte; x=0,60–1,20 Kochfeld; x=1,20–1,80 freie Platte; x=1,80–2,40 Spüle am Fenster (Annahme); x=2,40–3,00 freie Platte.
+Nordost x=3,00–3,60 m: Kühl-Hochschrank; x=3,60–4,20 Vorrats-Hochschrank; 0,04 m Rest zur Wand.
+Tisch x=1,25–2,45 m, y=1,60–2,20 m: 1,20 × 0,60 m, verschiebbar, ohne Strom/Wasser; Standposition dargestellt.
+Freie Platte geschätzt: Nord 3 × 0,60 × 0,60 + Tisch 1,20 × 0,60 = 1,80 m²; Spüle, Kochfeld und Hochschränke ausgeschlossen.
+Stauraum: fünf 60er Unterschränke einschließlich Kochfeld/Spüle, zwei 60er Hochschränke; Tisch offen, kein zusätzlicher geschlossener Stauraum angerechnet.
+Gassen bei geschlossenen Fronten: Nord 1,60−0,60=1,00 m; Süd 3,14−2,20=0,94 m; West bis Wand 1,25 m; Ost 4,24−2,45=1,79 m.
+Westtür y=2,17–3,08 m: Schwenkhülle x=0,00–0,91 m frei; Tisch liegt 0,34 m östlich dieser Hülle. Das ist kein zusätzlich nutzbarer Durchgang.
+Südtür x=1,72–2,56 m, 0,84 m breit: Zugang über südliche 0,94-m-Gasse; rechts bei x=2,56 m angeschlagen, öffnet nach außen ins Wohnen; Verbreiterung nicht vorausgesetzt.
+Osttür y=1,99–2,90 m, 0,91 m breit: oben angeschlagen, öffnet IN Küche; Schwenkhülle x=3,33–4,24/y=1,99–2,90 m frei. Bei 90° offenem Blatt zwischen Tisch und Blattspitze 3,33−2,45=0,88 m; umlaufende Möbelgasse bei geschlossener Tür mind. 0,94 m, kein komfortables Begegnen.
+Stil: ruhige helle Fronten, warmer Holztisch als beweglicher Gegenpol; Farben/Material nur Entwurf.
+Vorteile: getrennte zusätzliche Vorbereitungsfläche; Mitte durch Verschieben anpassbar; keine Leitungen zum Tisch.
+Nachteile: 1,00-m-Arbeitsgasse bei geöffneten Geräten eingeschränkt; Tisch muss kippsicher und gegen unbeabsichtigtes Verschieben gesichert sein; weniger geschlossener Stauraum als L-Küche.
+Abhängigkeiten: Anschlüsse, Brüstung, Heizkörper, Fensterflügel, Türanschläge, Geräteöffnungen und Bestandseinrichtung aufmessen; keine Montageplanung.

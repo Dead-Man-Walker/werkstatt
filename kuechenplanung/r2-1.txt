@@ -1,0 +1,15 @@
+R2 · 1: L-Küche mit freiem Fenster; Konzeptrevision mit unterbrochener Nordzeile, keine Montageplanung.
+Bestand: Küche 4,24 × 3,14 m, Fenster x=1,32–3,00 m und drei Türen wie Original; Koordinaten x links, y oben, Meter.
+Heizkörper laut User unter Fenster; Maße/Ventil unbekannt. Reserve x=1,22–3,12/y=0–0,60 komplett frei von Möbeln, Platte, Spüle/Geräten und Hängeschränken.
+Reserve 1,90 × 0,60 m ist Entwurfsannahme, kein Heizkörpermaß/Herstellerabstand; tatsächlicher Heizkörper kann breiter sein, Aufmaß zwingend.
+Nordwest x=0,60–1,20/y=0–0,60: 60er Kochfeld. Nordost x=3,14–3,64: 50er Vorrats-Hochschrank; x=3,64–4,24: 60er Kühlen, jeweils 0,60 m tief.
+Nordost beginnt 0,02 m östlich der Reserve; dies ist eine Konzeptreserve, tatsächliche Seiten-/Montageabstände offen.
+Nordwestecke x=0–0,60/y=0–0,60: Eckzone, nicht als freie Platte gerechnet; West x=0–0,60/y=0,60–1,20: 60er Spüle, Anschlusslage nur Entwurf.
+West y=1,20–1,80: 60er freie Platte; y=1,80–2,10: 30er freie Platte; Tiefe jeweils 0,60 m.
+Freie Platte: 0,90 × 0,60 = ca. 0,54 m²; Ecke/Spüle/Kochfeld/Hochschränke ausgeschlossen.
+Stauraum: Kochfeld, Spüle, 60er+30er Unterschrank und Eckzone; 50er Vorrat und 60er Kühlen. Heizkörper verdrängt die früheren Nord-Unterschränke.
+Wege: vor Westfront 4,24−0,60=3,64 m bis Ostwand; freie Mitte. Westende y=2,10 hält nur 0,07 m vor Westtürhülle y=2,17.
+Türfreiheit: Westhülle x=0–0,91/y=2,17–3,08 und Osthülle x=3,33–4,24/y=1,99–2,90 möbelfrei; Ost oben nach innen, Süd rechts nach außen angeschlagen.
+Stil/Vorteil: helle, ruhige Fronten; Fenster und Heizkörper bleiben zugänglich, Grundidee erhalten. Keine Heizkörperversetzung oder Verkleidung geplant.
+Nachteile: weniger feste Arbeits-/Stauraumfläche, keine durchgehende Nordplatte; neue Spülenlage verlangt Leitungsprüfung; bei Flügel/Tisch offene Geräte und Engstellen beachten.
+Abhängigkeiten: Heizkörper inklusive Ventil/Abständen, Fensterflügel/Brüstung, Anschlüsse, Geräteöffnungen und Beschläge aufmessen; keine belegte Verbesserung gegenüber heutiger Küche.

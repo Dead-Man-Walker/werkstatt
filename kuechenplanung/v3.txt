@@ -1,0 +1,16 @@
+Idee: Kompaktes U Nord+West mit kurzem, angeschlossenem Halbinsel-Flügel zum Wohnen; Flügel nur 0,40 m tief, kein volltiefes U.
+Raum: 4,24 × 3,14 m licht; x von links, y von oben; alle Möbelmaße Entwurf.
+Nord x=0,00–0,60 m: Eckzone; x=0,60–1,20 m: 60er Kochfeld; x=1,20–1,80 m: 60er freie Platte.
+Nord x=1,80–2,40 m: 60er Spüle am Fenster (Annahme); x=2,40–3,00 m: 60er freie Platte.
+Nordost x=3,00–3,60 m: Kühl-Hochschrank; x=3,60–4,20 m: Vorrats-Hochschrank; 0,04 m Rest zur Ostwand.
+West x=0,00–0,60 m/y=0,60–1,65 m: 60er und 45er Unterschrank mit freier Platte; y=1,65–2,05 m: Eckzone ohne Flächenansatz.
+Halbinsel x=0,60–1,80 m/y=1,65–2,05 m: zwei 60er Unterschränke mit 40 cm Korpustiefe einschließlich Platte als Entwurfsannahme; Sondertiefe prüfen.
+Freie Platte: Nord 1,20 × 0,60 + West 1,05 × 0,60 + Flügel 1,20 × 0,40 = ca. 1,83 m²; beide Ecken, Spüle, Kochfeld, Hochschränke ausgeschlossen.
+Stauraum: vier 60er Nord-Unterschränke inkl. Spüle/Kochfeld, West 60+45 cm, zwei flache 60er am Flügel, zwei Eckzonen, zwei Hochschränke; Eckzugriff offen.
+Wege: Nordzeile bis Halbinsel 1,65−0,60=1,05 m; Flügelspitze bis Ostwand 4,24−1,80=2,44 m, bis offenem Osttürblatt 3,33−1,80=1,53 m.
+Südlicher Querweg: Südwand bis Flügel 3,14−2,05=1,09 m; Wohnzimmeröffnung x=1,72–2,56 m vollständig frei, Zugang um östliche Flügelspitze.
+Westtürschwenk x=0,00–0,91 m/y=2,17–3,08 m frei; Möbelende y=2,05 m hält 0,12 m Abstand. Osttür schlägt oben angeschlagen IN Küche, Schwenkhülle x=3,33–4,24/y=1,99–2,90 m frei; Südtür rechts angeschlagen ins Wohnen.
+Stil: ruhige helle Fronten, dünne Platte; flacher Flügel als zur Wohnseite gerichtete Ablage, keine Sitzplätze eingeplant.
+Vorteile: zusätzliche freie Ablage und Stauraum; kurze Arbeitswege, alle drei Zugänge im Bestand erhalten.
+Nachteile: nur 1,05 m Arbeitsgasse, knapp bei geöffneten Auszügen/Geräten; flacher Flügel begrenzt Arbeitsnutzung; zwei schwer nutzbare Ecken.
+Abhängigkeiten: Anschlüsse, Brüstung, Heizkörper, Fensterflügel, Türanschläge, Sondertiefe und heutige Möblierung aufmessen; Öffnungserweiterung unbestimmt, keine Montageplanung.

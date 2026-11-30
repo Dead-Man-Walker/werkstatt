@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1950" viewBox="0 0 1800 1950"><rect width="1800" height="1950" fill="#f4f2ed" /><text x="55" y="48" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="bold" fill="#23302c">Fünf Küchenkonzepte · Wohnung W2 / Raum ③</text><text x="55" y="80" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="normal" fill="#23302c">Konzeptskizzen · 4,24 × 3,14 m · Anschlüsse/Brüstung ungeprüft · Flächen geschätzt</text><rect x="40" y="100" width="830" height="495" rx="14" fill="#faf9f6" stroke="#d8dcd4" /><svg width="820" height="490" viewBox="0 0 900 650" x="45" y="102">
+  <rect width="900" height="650" fill="#faf9f6" />
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">1 · L-Küche</text>
+    <text x="42" y="82" font-size="15">Nord + West · Hochschränke im Nordosten</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="150" y="200" width="60" height="60" fill="#a4c9a6" />
+    <rect x="150" y="260" width="60" height="60" fill="#a4c9a6" />
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14" />
+    <circle cx="240" cy="170" r="7" />
+    <rect x="343" y="153" width="34" height="34" rx="7" />
+    <circle cx="369" cy="179" r="2" fill="#343e39" />
+  </g>
+  
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454" />
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8" />
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5" />
+    <path d="M406 454 V538 M406 538 A84 84 0 0 1 322 454" stroke-dasharray="5 5" />
+    <path d="M574 339 H483 M483 339 A91 91 0 0 0 574 430" stroke-dasharray="5 5" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="212" y="228" font-size="12">Kochfeld</text>
+    <text x="325" y="228" font-size="12">Spüle*</text>
+    <text x="220" y="303" font-size="12">West: 2 × 60 Platte</text>
+    <text x="450" y="218" font-size="12">Kühlen</text>
+    <text x="518" y="236" font-size="12">Vorrat</text>
+    <text x="255" y="388" font-size="12">Mitte frei</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Entwurfsmaße</text>
+    <text x="610" y="186" font-size="13">Plattentiefe 0,60 m</text>
+    <text x="610" y="208" font-size="13">Nord: 2 × 0,60 m frei</text>
+    <text x="610" y="230" font-size="13">West: 1,20 m frei</text>
+    <text x="610" y="252" font-size="13">= ca. 1,44 m² freie Platte</text>
+    <text x="610" y="286" font-size="12">Grün: freie Platte</text>
+    <text x="610" y="305" font-size="12">Beige: Möbel/Geräte</text>
+    <text x="610" y="324" font-size="12">Blau: Bestandsfenster</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab Raum: 100 px/m.</text>
+  </g>
+</svg><rect x="930" y="100" width="830" height="495" rx="14" fill="#faf9f6" stroke="#d8dcd4" /><svg width="820" height="490" viewBox="0 0 900 650" x="935" y="102">
+  <rect width="900" height="650" fill="#faf9f6" />
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">2 · Zwei parallele Zeilen</text>
+    <text x="42" y="82" font-size="15">Nordzeile + kurzer, flacher Arbeitsblock links im Süden</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="246" y="409" width="70" height="45" fill="#a4c9a6" />
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14" />
+    <circle cx="240" cy="170" r="7" />
+    <rect x="343" y="153" width="34" height="34" rx="7" />
+    <circle cx="369" cy="179" r="2" fill="#343e39" />
+  </g>
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454" />
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8" />
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5" />
+    <path d="M406 454 V538 M406 538 A84 84 0 0 1 322 454" stroke-dasharray="5 5" />
+    <path d="M574 339 H483 M483 339 A91 91 0 0 0 574 430" stroke-dasharray="5 5" />
+    <path d="M290 200 V409 M284 208 L290 200 L296 208 M284 401 L290 409 L296 401" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="212" y="220" font-size="12">Kochfeld</text>
+    <text x="325" y="220" font-size="12">Spüle*</text>
+    <text x="450" y="218" font-size="12">Kühlen</text>
+    <text x="518" y="236" font-size="12">Vorrat</text>
+    <text x="305" y="307" font-size="13">2,09 m Arbeitsgasse</text>
+    <text x="305" y="327" font-size="11">zwischen den Plattenfronten</text>
+    <text x="252" y="435" font-size="11">70 × 45</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Entwurfsmaße</text>
+    <text x="610" y="186" font-size="13">Nord: 3 × 0,60 m freie Platte</text>
+    <text x="610" y="208" font-size="13">Südblock: 0,70 × 0,45 m</text>
+    <text x="610" y="230" font-size="13">= ca. 1,40 m² freie Platte</text>
+    <text x="610" y="268" font-size="12">Kurze zweite Zeile:</text>
+    <text x="610" y="288" font-size="12">durch beide Türen begrenzt.</text>
+    <text x="610" y="308" font-size="12">Sondermaß, geringe Tiefe.</text>
+    <text x="610" y="498" font-size="12">Grün: freie Platte</text>
+    <text x="610" y="517" font-size="12">Beige: Möbel/Geräte</text>
+    <text x="610" y="536" font-size="12">Blau: Bestandsfenster</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab Raum: 100 px/m.</text>
+  </g>
+</svg><rect x="40" y="610" width="830" height="495" rx="14" fill="#faf9f6" stroke="#d8dcd4" /><svg width="820" height="490" viewBox="0 0 900 650" x="45" y="612">
+  <rect width="900" height="650" fill="#faf9f6" />
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">3 · U mit kurzem Halbinsel-Flügel</text>
+    <text x="42" y="82" font-size="15">Nord + West · angeschlossener Flügel nur 0,40 m tief</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="150" y="200" width="60" height="60" fill="#a4c9a6" />
+    <rect x="150" y="260" width="60" height="45" fill="#a4c9a6" />
+    <rect x="150" y="305" width="60" height="40" fill="#e5d4b3" />
+    <rect x="210" y="305" width="60" height="40" fill="#a4c9a6" />
+    <rect x="270" y="305" width="60" height="40" fill="#a4c9a6" />
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14" /><circle cx="240" cy="170" r="7" />
+    <rect x="343" y="153" width="34" height="34" rx="7" />
+    <circle cx="369" cy="179" r="2" fill="#343e39" />
+  </g>
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454" />
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8" />
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5" />
+    <path d="M406 454 V538 M322 454 A84 84 0 0 0 406 538" stroke-dasharray="5 5" />
+    <path d="M574 339 H483 M483 339 A91 91 0 0 0 574 430" stroke-dasharray="5 5" />
+  </g>
+  <g fill="none" stroke="#698e79" stroke-width="1.5">
+    <path d="M297 204 V301 M292 209 L297 204 L302 209 M292 296 L297 301 L302 296" />
+    <path d="M352 349 V450 M347 354 L352 349 L357 354 M347 445 L352 450 L357 445" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="214" y="218" font-size="11">Kochfeld</text>
+    <text x="337" y="218" font-size="11">Spüle*</text>
+    <text x="455" y="218" font-size="11">Kühlen</text>
+    <text x="517" y="235" font-size="11">Vorrat</text>
+    <text x="304" y="267" font-size="12">1,05 m</text>
+    <text x="223" y="330" font-size="11">Flügel 1,20 × 0,40</text>
+    <text x="363" y="439" font-size="12">1,09 m Querweg</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Entwurfsmaße</text>
+    <text x="610" y="187" font-size="13">Nord/West: 0,60 m tief</text>
+    <text x="610" y="210" font-size="13">Flügel: 0,40 m Sondertiefe</text>
+    <text x="610" y="233" font-size="13">Ca. 1,83 m² freie Platte</text>
+    <text x="610" y="265" font-size="12">Ostpassage: 2,44 m</text>
+    <text x="610" y="287" font-size="12">Westtür: 0,12 m Abstand</text>
+    <text x="610" y="485" font-size="12">Grün: freie Platte</text>
+    <text x="610" y="506" font-size="12">Beige: Möbel/Geräte</text>
+    <text x="610" y="540" font-size="12">Arbeitsgasse bei offenen</text>
+    <text x="610" y="558" font-size="12">Geräten/Auszügen knapp.</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab Raum: 100 px/m.</text>
+  </g>
+</svg><rect x="930" y="610" width="830" height="495" rx="14" fill="#faf9f6" stroke="#d8dcd4" /><svg width="820" height="490" viewBox="0 0 900 650" x="935" y="612">
+  <rect width="900" height="650" fill="#faf9f6" />
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">4 · Nordzeile + Arbeitstisch</text>
+    <text x="42" y="82" font-size="15">Kompakt und verschiebbar · Tisch ohne Anschlüsse</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="275" y="300" width="120" height="60" rx="3" fill="#a4c9a6" stroke-width="3" />
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14" /><circle cx="240" cy="170" r="7" />
+    <rect x="343" y="153" width="34" height="34" rx="7" />
+    <circle cx="369" cy="179" r="2" fill="#343e39" />
+  </g>
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454" />
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8" />
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5" />
+    <path d="M406 454 V538 M322 454 A84 84 0 0 0 406 538" stroke-dasharray="5 5" />
+    <path d="M574 339 H483 M483 339 A91 91 0 0 0 574 430" stroke-dasharray="5 5" />
+  </g>
+  <g fill="none" stroke="#798e80" stroke-width="1.2">
+    <path d="M335 200 V300 M330 200 H340 M330 300 H340 M335 360 V454 M330 360 H340 M330 454 H340" />
+    <path d="M150 279 H275 M150 274 V284 M275 274 V284 M395 279 H574 M395 274 V284 M574 274 V284" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="212" y="224" font-size="12">Kochfeld</text>
+    <text x="345" y="224" font-size="12">Spüle*</text>
+    <text x="450" y="218" font-size="12">Kühlen</text>
+    <text x="518" y="236" font-size="12">Vorrat</text>
+    <text x="347" y="258" font-size="12">1,00 m</text>
+    <text x="191" y="271" font-size="12">1,25 m</text>
+    <text x="459" y="271" font-size="12">1,79 m</text>
+    <text x="286" y="325" font-size="13" font-weight="bold">Arbeitstisch</text>
+    <text x="286" y="346" font-size="12">1,20 × 0,60 m</text>
+    <text x="347" y="409" font-size="12">0,94 m</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Entwurfsmaße</text>
+    <text x="610" y="187" font-size="13">Nordzeile 4,20 × 0,60 m</text>
+    <text x="610" y="211" font-size="13">3 × 0,60 m freie Platte</text>
+    <text x="610" y="235" font-size="13">+ Tisch 0,72 m²</text>
+    <text x="610" y="259" font-size="13">= ca. 1,80 m² freie Platte</text>
+    <text x="610" y="295" font-size="12">Gassen bei geschlossenen Fronten</text>
+    <text x="610" y="317" font-size="12">Süd: 0,94 m; kein Sitzplatz</text>
+    <text x="610" y="346" font-size="12">Osttür offen: 0,88 m am Tisch</text>
+    <text x="610" y="490" font-size="12">Treppe: Schwenkraum frei</text>
+    <text x="610" y="512" font-size="12">Westmaß bis Wand, nicht Türblatt</text>
+    <text x="610" y="534" font-size="12">Grün: freie Platte · Beige: Möbel</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab Raum: 100 px/m.</text>
+  </g>
+</svg><rect x="40" y="1120" width="830" height="495" rx="14" fill="#faf9f6" stroke="#d8dcd4" /><svg width="820" height="490" viewBox="0 0 900 650" x="45" y="1122">
+  <rect width="900" height="650" fill="#faf9f6" />
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">5 · Offene Wohnküche als Option</text>
+    <text x="42" y="82" font-size="15">Arbeitsfläche in den Wohnbereich erweitern · Bauprüfung erforderlich</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3" />
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6" />
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992" />
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992" />
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14" />
+    <circle cx="240" cy="170" r="7" />
+    <rect x="343" y="153" width="34" height="34" rx="7" />
+    <circle cx="369" cy="179" r="2" fill="#343e39" />
+  </g>
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454" />
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8" />
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5" />
+    <path d="M406 454 V538 M322 454 A84 84 0 0 0 406 538" stroke-dasharray="5 5" />
+    <path d="M574 339 H483 M574 430 A91 91 0 0 1 483 339" stroke-dasharray="5 5" />
+    <path d="M430 200 V454 M424 208 L430 200 L436 208 M424 446 L430 454 L436 446" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="212" y="220" font-size="12">Kochfeld</text>
+    <text x="325" y="220" font-size="12">Spüle*</text>
+    <text x="450" y="218" font-size="12">Kühlen</text>
+    <text x="518" y="236" font-size="12">Vorrat</text>
+    <text x="230" y="307" font-size="13">2,54 m freie Tiefe</text>
+    <text x="230" y="329" font-size="12">Küche bleibt maßstäblich</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Bedingte Erweiterung</text>
+    <text x="610" y="186" font-size="13">Breitere Südöffnung: Option.</text>
+    <text x="610" y="208" font-size="13">Breite und Statik unbestimmt.</text>
+    <text x="610" y="230" font-size="13">Gezeichnet: Bestandsöffnung.</text>
+    <text x="610" y="266" font-size="13">Küche: 1,08 m² freie Platte</text>
+    <text x="610" y="288" font-size="13">Wohnraum optional: +1,08 m²</text>
+    <text x="610" y="310" font-size="13">Gesamt bedingt: ca. 2,16 m²</text>
+    <text x="430" y="480" font-size="12">Wohnbereich ⑤+⑥ · Schema, ohne Maßstab</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="430" y="498" width="150" height="40" fill="#a4c9a6" />
+    <path d="M480 498 V538 M530 498 V538" />
+    <rect x="600" y="498" width="50" height="40" fill="#d1b992" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="436" y="523" font-size="12">Platte 1,80 × 0,60 m</text>
+    <text x="610" y="523" font-size="12">60er</text>
+    <text x="430" y="558" font-size="11">Nur Möbelidee; Lage und Wege nicht vermessen.</text>
+    <text x="430" y="578" font-size="11">Grün: freie Platte · Beige: Möbel/Geräte · Blau: Fenster</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab nur Küche: 100 px/m.</text>
+  </g>
+</svg><text x="970" y="1180" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="bold" fill="#23302c">Einordnung der Konzepte</text><text x="970" y="1224" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">1: ausgewogener Ausgangspunkt, freie Mitte.</text><text x="970" y="1258" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">4: mehr flexible Platte; Tisch ohne Anschlüsse.</text><text x="970" y="1315" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">3: mehr fester Stauraum, engere Arbeitsgasse.</text><text x="970" y="1372" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">5: bei geprüfter breiter Öffnung und Stellplatz.</text><text x="970" y="1429" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">Keine belastbare Vorherfläche dokumentiert:</text><text x="970" y="1463" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">Flächen sind Entwurfsschätzungen, kein belegter Gewinn.</text><text x="970" y="1520" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">Original: gaiberg122_eg.svg · 02.11.2026</text><text x="970" y="1554" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" fill="#23302c">Nebenraum ③a gehört nicht zur Küche.</text><text x="55" y="1655" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="bold" fill="#23302c">Vergleich · freie Platte ohne Spüle, Kochfeld und Hochschränke</text><rect x="55" y="1674" width="1685" height="36" fill="#e3eddf" /><text x="65" y="1700" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" fill="#23302c">Konzept</text><text x="365" y="1700" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" fill="#23302c">Freie Platte</text><text x="675" y="1700" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" fill="#23302c">Schwerpunkt</text><text x="1130" y="1700" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" fill="#23302c">Grenze / Abhängigkeit</text><line x1="55" y1="1751" x2="1740" y2="1751" stroke="#d8dcd4" /><text x="65" y="1740" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1 · L-Küche</text><text x="365" y="1740" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,44 m²</text><text x="675" y="1740" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Freie Mitte</text><text x="1130" y="1740" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Eckzugriff; Leitungsführung prüfen</text><line x1="55" y1="1786" x2="1740" y2="1786" stroke="#d8dcd4" /><text x="65" y="1775" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">2 · Zwei Zeilen</text><text x="365" y="1775" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,40 m²</text><text x="675" y="1775" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">2,09 m Arbeitsgasse</text><text x="1130" y="1775" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Südblock nur 70 × 45 cm; knappe Reserven</text><line x1="55" y1="1821" x2="1740" y2="1821" stroke="#d8dcd4" /><text x="65" y="1810" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">3 · U / Halbinsel</text><text x="365" y="1810" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,83 m²</text><text x="675" y="1810" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Mehr Stauraum</text><text x="1130" y="1810" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,05 m Arbeitsgasse; Sondertiefe</text><line x1="55" y1="1856" x2="1740" y2="1856" stroke="#d8dcd4" /><text x="65" y="1845" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">4 · Arbeitstisch</text><text x="365" y="1845" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,80 m²</text><text x="675" y="1845" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Verschiebbar; ohne Wandöffnung</text><text x="1130" y="1845" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">1,00 m Nord / 0,94 m Süd; Osttür offen 0,88 m</text><line x1="55" y1="1891" x2="1740" y2="1891" stroke="#d8dcd4" /><text x="65" y="1880" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">5 · Wohnküche</text><text x="365" y="1880" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">2,16 m² bedingt</text><text x="675" y="1880" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Zusätzliche Wohnraumplatte</text><text x="1130" y="1880" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Küche allein 1,08 m²; Durchbruch/Stellplatz offen</text><text x="55" y="1940" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="normal" fill="#23302c">Bestandsgeometrie aus lokalem Original; Wohnraumerweiterung nur schematisch und bedingt. Keine Ausführungsplanung.</text></svg>

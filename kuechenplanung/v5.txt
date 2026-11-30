@@ -1,0 +1,17 @@
+Idee: offene Wohnküche als bedingte Option; Nordzeile in Küche, zusätzliche Arbeits-/Stauraummöbel im künftig zusammengelegten Wohnbereich ⑤+⑥.
+Bestand: Küchenraum 4,24 × 3,14 m, Fenster und drei Türen unverändert gezeichnet; Öffnungsbreite zum Wohnen nicht festgelegt, Statik offen.
+Nord x=0,00–0,60 m: freie Platte; x=0,60–1,20 m: 60er Kochfeld; x=1,20–1,80 m: freie Platte, jeweils 0,60 m tief.
+Nord x=1,80–2,40 m: 60er Spüle am Fenster (Annahme); x=2,40–3,00 m: freie Platte, jeweils 0,60 m tief.
+Nordost x=3,00–3,60 m: 60er Kühl-Hochschrank; x=3,60–4,20 m: 60er Vorrats-Hochschrank; 0,04 m Rest zur Ostwand.
+Wohnraum nur schematisch: Arbeitskommode 1,80 × 0,60 m mit drei 60er Unterschränken plus 60er Vorrats-Hochschrank; keine vermessene Position behauptet.
+Wohnraum-Möbelbild liegt außerhalb des gezeichneten Bestands-Türschwenks; tatsächlicher Stellort und Bewegungsflächen bleiben ungeprüft.
+Freie Platte geschätzt: Küche 1,80 × 0,60 = 1,08 m²; Wohnraum optional 1,80 × 0,60 = 1,08 m²; zusammen bedingt 2,16 m² ohne Spüle/Kochfeld/Hochschränke.
+Stauraum: Küche fünf 60er Unterschränke einschließlich Spüle/Kochfeld und zwei 60er Hochschränke; Wohnraum optional drei 60er Unterschränke und ein 60er Hochschrank.
+Küchenwege: Nordfront bis Südwand 3,14 − 0,60 = 2,54 m; Westschwenk x≤0,91/y=2,17–3,08 m und Ostschwenk x=3,33–4,24/y=1,99–2,90 m frei; Südtür außen rechts angeschlagen.
+Wohnraumwege: keine gemessene Gassenbreite; im nächsten Planungsschritt Stellplatz, Türlauf und durchgehende Wege zum Wohnbereich nachweisen.
+Stil: gleiche helle Fronten und Platte in beiden Bereichen, Arbeitskommode als wohnliches Möbel; Materialien nur Entwurf.
+Vorteile: zusätzliche zusammenhängende 1,80-m-Arbeitsfläche, mehr Stauraum, freie Küchenmitte, mögliche Verbindung von Kochen und Wohnen.
+Nachteile: beansprucht Wohnfläche, zusätzliche Wege zwischen beiden Arbeitsbereichen; Baumaßnahme nur nach Prüfung, kein nachgewiesener Stellplatz im Wohnzimmer.
+Abhängigkeiten: breite Öffnung/Verbindung ⑤+⑥ nur Absicht; Statik, Genehmigungsbedarf, Wohnraummöblierung und tatsächliche Wege vor Festlegung prüfen.
+Anschlüsse, Brüstung, Heizkörper, Fensterflügel und Beschläge ungeprüft; Spülenlage nur Annahme; keine zusätzliche Wasser-/Stromversorgung für die Kommode behauptet.
+Ohne gesicherte Wohnraum-Erweiterung beträgt die dargestellte Küchenplatte 1,08 m²; kein Anspruch auf Montagefähigkeit.

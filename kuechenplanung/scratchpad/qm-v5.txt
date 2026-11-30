@@ -1,0 +1,13 @@
+Unabhängige QM v5 · 30.11.2026 · PASS als bedingtes Konzept, Wohnraum-Stellplatz nicht nachgewiesen.
+Gelesen: vertrag.md, v5.svg/v5.txt, sicht-v5.txt, Original gaiberg122_eg.svg und EG_M/eg()-Geometrie; Originalvorschau original.png angesehen. Keine v5-Entwurfsdatei selbst geändert.
+Ausgeführt: rsvg-convert -w 1200 v5.svg -o scratchpad/qm-v5.png; eigenes Rendering mit view_image angesehen.
+PASS Grundmaß/Fenster: Küche 424×314 px ab (150,140)=4,24×3,14 m; Nordfenster x=1,32..3,00 m blau; keine erfundene Küchenöffnung.
+PASS Zugänge/Schwenke gegen Original: West y=2,17..3,08 m innen; Süd x=1,72..2,56 m außen/rechts, Originalblatt (101.2,78.7)→(101.2,87.1); Ost y=1,99..2,90 m innen/oben, Originalblatt (118,66)→(108.9,66). Alle drei Schwenke möbelfrei.
+PASS Möbel/Gasse Küche: sieben 60er Nordmodule, 0,60 m tief, 4 cm Rest; 3,14−0,60=2,54 m freie Tiefe. Kochfeld/Spüle/Kühlen lesbar; Hochschränke außerhalb Fenster.
+PASS Rechnung: Küchenplatte 1,80×0,60=1,08 m²; bedingt Wohnkommode 1,80×0,60=1,08 m²; bedingt zusammen 2,16 m². Ohne Erweiterung nur 1,08 m², Spüle/Kochfeld/Hochschränke ausgeschlossen.
+PASS Stauraum: Küche fünf Unterschränke inklusive Geräte/Spüle und zwei Hochschränke; optional Wohnraum drei 60er Unterschränke plus 60er Hochschrank, keine Doppelzählung.
+PASS Erweiterung: Bestands-Südöffnung unverändert, breitere Öffnung nur Textoption ohne Maß/Statikfreigabe; kein Ofen. Wohnmöbel außerhalb Küche und Südbogen, Schema ausdrücklich ohne Maßstab/Lageaufmaß.
+PASS Wege-Ehrlichkeit: Wohnraum-Gasse nicht belegt, sondern ausdrücklich offen; Stellbarkeit, Türlauf, Verbindung ⑤+⑥ und Statik als Voraussetzung. Darum nur bedingte Option.
+PASS Annahmen/Render: Anschlüsse/Brüstung ungeprüft, Spüle nur Annahme; eigenes Endbild lesbar, Maßpfeil nicht auf Kühlen-Label, keine Textkollision.
+PASS Iteration als gelesen belegt: sicht-v5.txt nennt verschobenen Tiefenpfeil/Label und korrigierte Türbögen, erneutes Rendering; Endbild zeigt diese Änderungen.
+Grenze: zusätzlicher Wohnflächenverbrauch/Bauprüfung, Stellort und Bewegungsflächen im Wohnzimmer offen. Keine Montagefreigabe. Bericht mit apply_patch angelegt.

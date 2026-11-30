@@ -1,0 +1,12 @@
+Unabhängige QM v1 Endstand · 30.11.2026 · PASS als Konzept; alte Türabnahme ersetzt.
+Gelesen: vertrag.md, v1.svg/v1.txt, sicht-v1.txt, Original gaiberg122_eg.svg; Originalvorschau original.png angesehen. Keine v1-Entwurfsdatei selbst geändert.
+Ausgeführt: rsvg-convert -w 1200 v1.svg -o scratchpad/qm-v1.png; eigenes Endrender angesehen.
+PASS Originalbeleg: Ostblatt Original (118,66)→(108.9,66) nach links in Küche, Bogen bis (118,75.1); Südblatt (101.2,78.7)→(101.2,87.1) rechts angeschlagen. Endentwurf bildet beides korrekt ab.
+PASS Grundmaß/Fenster: 424×314 px ab (150,140)=4,24×3,14 m; Nordfenster lokal x=1,32..3,00 m blau; keine weitere Öffnung.
+PASS Zugänge/Schwenke: West y=2,17..3,08 m innen, Süd x=1,72..2,56 m außen/rechts, Ost y=1,99..2,90 m innen/oben; keine Möbel in Westhülle x≤0,91 oder Osthülle x=3,33..4,24 m.
+PASS Möbel/Gassen: Nord sieben 60er, West zwei 60er plus Ecke, 0,60 m tief, 4 cm Nordostrest; Westende y=1,80 hält 0,37 m Abstand zur Westtür; freie Tiefe 2,54 m, Breite 3,64 m bis Wand.
+PASS Rechnung: Nord 1,20×0,60=0,72 plus West 1,20×0,60=0,72 ergibt 1,44 m² ohne Ecke/Spüle/Kochfeld/Hochschränke.
+PASS Funktion/Stauraum: Kochfeld, Spüle*, Kühlen lesbar; sechs 60er Unterschränke plus Ecke und zwei Hochschränke plausibel.
+PASS Annahmen: Anschlüsse/Brüstung ungeprüft, Spüle nur Annahme, keine breitere Öffnung/Bestandsanschlüsse behauptet.
+PASS Render/Iteration: eigenes Endbild lesbar, korrigierte Bögen sichtbar; sicht-v1.txt belegt verschobene Funktionslabels und erneutes Rendering, Bestandskorrektur separat dokumentiert.
+Grenze: Fenster/Heizung/Anschlüsse und tatsächliche Beschläge ungeprüft; keine Montagefreigabe. Prüfbericht mit apply_patch aktualisiert.

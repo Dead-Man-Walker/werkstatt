@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <rect width="900" height="650" fill="#faf9f6"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="42" y="55" font-size="28" font-weight="bold">5 · Offene Wohnküche als Option</text>
+    <text x="42" y="82" font-size="15">Arbeitsfläche in den Wohnbereich erweitern · Bauprüfung erforderlich</text>
+    <text x="150" y="117" font-size="14">4,24 m licht</text>
+    <text x="65" y="300" font-size="14" transform="rotate(-90 65 300)">3,14 m licht</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="150" y="140" width="60" height="60" fill="#a4c9a6"/>
+    <rect x="210" y="140" width="60" height="60" fill="#e5d4b3"/>
+    <rect x="270" y="140" width="60" height="60" fill="#a4c9a6"/>
+    <rect x="330" y="140" width="60" height="60" fill="#e5d4b3"/>
+    <rect x="390" y="140" width="60" height="60" fill="#a4c9a6"/>
+    <rect x="450" y="140" width="60" height="60" fill="#d1b992"/>
+    <rect x="510" y="140" width="60" height="60" fill="#d1b992"/>
+  </g>
+  <g fill="none" stroke="#343e39" stroke-width="2">
+    <circle cx="240" cy="170" r="14"/>
+    <circle cx="240" cy="170" r="7"/>
+    <rect x="343" y="153" width="34" height="34" rx="7"/>
+    <circle cx="369" cy="179" r="2" fill="#343e39"/>
+  </g>
+  <g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square">
+    <path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454"/>
+  </g>
+  <line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8"/>
+  <g fill="none" stroke="#687d80" stroke-width="2">
+    <path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448" stroke-dasharray="5 5"/>
+    <path d="M406 454 V538 M322 454 A84 84 0 0 0 406 538" stroke-dasharray="5 5"/>
+    <path d="M574 339 H483 M574 430 A91 91 0 0 1 483 339" stroke-dasharray="5 5"/>
+    <path d="M430 200 V454 M424 208 L430 200 L436 208 M424 446 L430 454 L436 446"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="315" y="133" font-size="12" fill="#2c759b">Fenster 1,68 m</text>
+    <text x="212" y="220" font-size="12">Kochfeld</text>
+    <text x="325" y="220" font-size="12">Spüle*</text>
+    <text x="450" y="218" font-size="12">Kühlen</text>
+    <text x="518" y="236" font-size="12">Vorrat</text>
+    <text x="230" y="307" font-size="13">2,54 m freie Tiefe</text>
+    <text x="230" y="329" font-size="12">Küche bleibt maßstäblich</text>
+    <text x="70" y="470" font-size="12">Treppe</text>
+    <text x="325" y="561" font-size="12">Wohnen</text>
+    <text x="605" y="461" font-size="12">Flur</text>
+    <text x="610" y="160" font-size="16" font-weight="bold">Bedingte Erweiterung</text>
+    <text x="610" y="186" font-size="13">Breitere Südöffnung: Option.</text>
+    <text x="610" y="208" font-size="13">Breite und Statik unbestimmt.</text>
+    <text x="610" y="230" font-size="13">Gezeichnet: Bestandsöffnung.</text>
+    <text x="610" y="266" font-size="13">Küche: 1,08 m² freie Platte</text>
+    <text x="610" y="288" font-size="13">Wohnraum optional: +1,08 m²</text>
+    <text x="610" y="310" font-size="13">Gesamt bedingt: ca. 2,16 m²</text>
+    <text x="430" y="480" font-size="12">Wohnbereich ⑤+⑥ · Schema, ohne Maßstab</text>
+  </g>
+  <g stroke="#987e56" stroke-width="1.5">
+    <rect x="430" y="498" width="150" height="40" fill="#a4c9a6"/>
+    <path d="M480 498 V538 M530 498 V538"/>
+    <rect x="600" y="498" width="50" height="40" fill="#d1b992"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#23302c">
+    <text x="436" y="523" font-size="12">Platte 1,80 × 0,60 m</text>
+    <text x="610" y="523" font-size="12">60er</text>
+    <text x="430" y="558" font-size="11">Nur Möbelidee; Lage und Wege nicht vermessen.</text>
+    <text x="430" y="578" font-size="11">Grün: freie Platte · Beige: Möbel/Geräte · Blau: Fenster</text>
+    <text x="42" y="604" font-size="14" font-weight="bold">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+    <text x="42" y="628" font-size="10" fill="#64706c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; * Spüle am Fenster nur Annahme. Maßstab nur Küche: 100 px/m.</text>
+  </g>
+</svg>

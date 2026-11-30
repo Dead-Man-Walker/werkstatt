@@ -1,0 +1,16 @@
+Idee: zwei parallele Zeilen, Nordzeile plus kurzer, flacher Arbeitsblock an der südlichen linken Wand; keine Insel.
+Raum: 4,24 × 3,14 m licht; x von links, y von oben; alle folgenden Möbelmaße Entwurf.
+Nord x=0,00–0,60 m: freie Platte; x=0,60–1,20 m: 60er Kochfeld; x=1,20–1,80 m: freie Platte, jeweils 0,60 m tief.
+Nord x=1,80–2,40 m: 60er Spüle am Fenster (Annahme); x=2,40–3,00 m: freie Platte, jeweils 0,60 m tief.
+Nordost x=3,00–3,60 m: 60er Kühl-Hochschrank; x=3,60–4,20 m: 60er Vorrats-Hochschrank; 0,04 m Rest zur Ostwand.
+Südblock x=0,96–1,66 m/y=2,69–3,14 m: 0,70 m breit, 0,45 m tief; flacher Unterschrank mit freier Platte, Sondermaß offen.
+Freie Platte geschätzt: Nord 1,80 × 0,60 + Süd 0,70 × 0,45 = 1,395 ≈ 1,40 m²; Spüle, Kochfeld und Hochschränke ausgeschlossen.
+Stauraum: fünf 60er Nord-Unterschränke einschließlich Spüle/Kochfeld, ein flacher 70er Süd-Unterschrank, zwei 60er Hochschränke; Innenaufteilung offen.
+Wege: Arbeitsgasse 2,69 − 0,60 = 2,09 m zwischen Nord- und Südplatte; rechts des Südblocks 4,24 − 1,66 = 2,58 m frei.
+Westschwenk x=0,00–0,91 m/y=2,17–3,08 m bleibt frei; Südblock beginnt 0,05 m daneben, endet 0,06 m vor Bestands-Südtür x=1,72 m.
+Bestandstüren nach Original: Ost öffnet in Küche, Schwenkhülle x=3,33–4,24 m/y=1,99–2,90 m frei; Südtür rechts bei x=2,56 m angeschlagen, öffnet ins Wohnen.
+Stil: zwei ruhige, parallele Frontlinien; helle Fronten, grüne Markierung nur Darstellung der freien Platte.
+Vorteile: separate Abstell-/Vorbereitungsplatte, freie Mitte, alle drei Bestandszugänge erhalten.
+Nachteile: zweite Zeile wegen Westschwenk und Südtür nur 0,70 m lang/0,45 m tief; geringe Reserven für Beschläge, Aufmaß zwingend; Nordzeile bleibt Hauptarbeitsort.
+Abhängigkeiten: Anschlüsse, Brüstung, Heizkörper, Fensterflügel, tatsächliche Türblätter/Zargen und Einrichtung ungeprüft; Spülenlage nur Annahme.
+Eine mögliche Verbreiterung der Südtür ist unbestimmt und erfordert Neubewertung des Südblocks; keine Montageplanung.

@@ -1,0 +1,13 @@
+QM v4 · 30.11.2026 · PASS als Konzept nach Türkorrektur durch anderen Agenten; Prüfer war Autor des Erstentwurfs, daher keine vollständig unabhängige Gesamtabnahme. Türkorrektur unabhängig gegengeprüft.
+Gelesen: korrigierter vertrag.md, finales v4.svg/v4.txt, sicht-v4.txt und Original /home/kev/wissen/immobilien/gaiberg-hauptstr-122/bauplan/gaiberg122_eg.svg; Originalvorschau scratchpad/original.png angesehen.
+Ausgeführt: rsvg-convert -w 1200 v4.svg -o scratchpad/qm-v4.png; eigene Endvorschau mit view_image angesehen.
+PASS Grundmaß/Fenster: 4,24×3,14 m, Kontur (150,140)..(574,454), Nordfenster x1,32..3,00 m, blau; keine zusätzlichen Öffnungen.
+PASS Türen/Schwenke gegen Original: West y2,17..3,08 in Küche; Ost y1,99..2,90 oben angeschlagen in Küche, M574 339 H483; Süd x1,72..2,56 rechts angeschlagen ins Wohnen, M406 454 V538. Alle drei Schwenkbereiche möbelfrei.
+PASS Möbel: sieben 60er Nordmodule, 0,60 m tief, 4 cm Rest; Tisch x1,25..2,45/y1,60..2,20 =1,20×0,60 m, ohne Anschlüsse/Platz zum Sitzen, verschiebbar, ausdrücklich keine volle Kücheninsel.
+PASS Gassen bei geschlossenen Fronten/Türen: N1,00/S0,94/W1,25/O1,79 m; Westmaß bis Wand, Türschwenkhülle maximal x0,91, Tisch außerhalb.
+PASS tatsächlich offene Osttür: Blattspitze x3,33 bei y1,99 liegt auf Tischhöhe; 3,33−2,45=0,88 m lokale Engstelle. In finalem v4.txt und SVG ausdrücklich genannt, daher keine pauschale 1,79-m-Passage behauptet.
+PASS Südweg: Tisch endet y2,20, bis Wand y3,14 bleiben 0,94 m; Südtür 0,84 m unverändert, über südlichen Umlauf erreichbar; kein komfortables Begegnen behauptet.
+PASS Funktionen/Fläche: Kochfeld, Spüle*, Kühlen beschriftet; 3×0,60×0,60+1,20×0,60=1,80 m² freie Platte ohne Geräte/Spüle/Hochschränke. Tisch ohne geschlossenen Stauraum gerechnet.
+PASS Annahmen: Anschlüsse/Brüstung ungeprüft, Spüle am Fenster Annahme, Geräteöffnung und Tischsicherung offen, keine Montagefähigkeit behauptet.
+PASS Render/Iteration: Erstkorrektur verlegte Erläuterungen und präzisierte Maßlinien; Fremdkorrektur Türbögen plus 0,88-m-Warnung sichtbar im eigenen finalen Rendering; Titel/Maße/Quelle und Funktionen lesbar, keine Überlagerung.
+Änderungsprotokoll: apply_patch erzeugte scratchpad/qm-v4.txt; rsvg-convert erzeugte scratchpad/qm-v4.png; für Endprüfung keine Entwurfs-/Bestandsdateien geändert.

@@ -1,0 +1,16 @@
+Gelesen: vertrag.md, Referenz v1.svg/v1.txt, Original gaiberg122_eg.svg und Originalvorschau scratchpad/original.png; keine Bestandsquelle geändert.
+Ausgeführt: apply_patch für v3.svg und v3.txt; rsvg-convert -w 1200 v3.svg -o scratchpad/v3.png; gerendertes Ergebnis mit view_image angesehen.
+Iteration 1 FAIL: Legende und Warntext kreuzten den östlichen Türschwenk im ersten Rendering.
+Korrektur: Legende von y=319/340 nach 485/506 und Warntext von y=373/391 nach 540/558 versetzt; erneuter rsvg-convert und erneute Sichtprüfung.
+PASS Grundmaß: Original 4,24 × 3,14 m; Entwurf Raumkontur (150,140)..(574,454), 100 px/m.
+PASS Fenster: Nord x=1,32..3,00 m, blau; keine weitere Öffnung ergänzt.
+PASS Türen: West y=2,17..3,08 m, Süd x=1,72..2,56 m, Ost y=1,99..2,90 m entsprechen Originalgeometrie; Türziele beschriftet.
+FAIL überholte Erstfassung: Osttür fälschlich zum Flur, Südtür links statt rechts angeschlagen dargestellt; ursprünglicher Vertragsfehler gegen Original-SVG korrigiert.
+PASS Türschwenk nach Korrektur: West in Küche, Süd rechts angeschlagen ins Wohnen, Ost oben angeschlagen IN Küche; kein Möbel im jeweiligen Schwenkraum, Westmöbel endet 0,12 m vor dessen Rechteckgrenze.
+PASS Möbelmaß als Konzept: Nord/West 0,60 m, angeschlossener kurzer Flügel 1,20 × 0,40 m; Sondertiefe ausdrücklich ungeprüft. Kein volltiefes U behauptet.
+PASS Gassen: 1,65−0,60=1,05 m Arbeitsgasse, 3,14−2,05=1,09 m Südquerweg, 4,24−1,80=2,44 m Passage östlich der Flügelspitze; sichtbare Pfeile Nord/Süd.
+PASS Funktion: Kochfeld, angenommene Spüle und Kühlen markiert; freie Platte 0,72+0,63+0,48=1,83 m² ohne beide Ecken/Geräte/Hochschränke.
+PASS Annahmen: Anschlüsse/Brüstung ungeprüft, Spüle am Fenster Annahme, keine Öffnungsverbreiterung behauptet, keine Sitzplätze/Erweiterung ins Wohnen.
+PASS Rendering nach Iteration: Texte vollständig sichtbar; Legende/Warnung unter östlichem Türschwenk; Wege, Funktionen, Originalöffnungen getrennt lesbar.
+Ausgeführt nach Bestandskorrektur: apply_patch v3.svg/v3.txt; rsvg-convert -w 1200 v3.svg -o scratchpad/v3.png, view_image. Querwegtext nach y=439 verschoben; korrigierte Ost-/Südbögen frei und lesbar. Flügelspitze bis 90° offenem Osttürblatt 1,53 m.
+Grenze: Bei geöffneten Geräten/Auszügen knappe Gasse; 40-cm-Flügel als begrenzte Ablage, keine Montage- oder Ergonomiefreigabe.

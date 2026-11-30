@@ -1,0 +1,16 @@
+Gelesen: vertrag.md vollständig, v1.svg/v1.txt, Original gaiberg122_eg.svg; gesehen: original.png und beide eigenen Renderstände von v2.png.
+Ausgeführt: apply_patch erzeugte v2.svg/v2.txt; rsvg-convert -w 1200 v2.svg -o scratchpad/v2.png vor und nach sichtbarer Korrektur.
+Iteration: erster Render FAIL – Legende kreuzte östlichen Türbogen; nach unten auf y=498/517/536 verschoben. Maßpfeil von verkürzter Strecke auf reale Plattenfronten y=200/409 verlängert. Zweiter Render: PASS.
+PASS Grundmaß: Originalraum 4,24 × 3,14 m, Entwurfskontur (150,140)–(574,454), 100 px/m.
+PASS Fenster: Nord x=1,32–3,00 m; blau, kein Hochschrank davor; Spülenlage ausdrücklich Annahme.
+PASS Türen: West y=2,17–3,08 m, Süd x=1,72–2,56 m, Ost y=1,99–2,90 m; Positionen und Schwenkrichtungen mit Originalbild verglichen.
+PASS Westschwenk: gesamte Hüllfläche bis x=0,91 m frei; Südblock beginnt x=0,96 m. 5 cm Reserve nur Entwurf, tatsächliche Beschläge ungeprüft.
+PASS Südweg: Südblock endet x=1,66 m, 6 cm vor Öffnungsbeginn; kein Block im Türquerschnitt. Verbreiterung unbestimmt.
+PASS Möbel: Nord 60 cm Tiefe, sieben 60er Module; Süd 70 × 45 cm, ausdrücklich kurzes/flaches Sondermaß; 4 cm Nordost-Rest ungeprüft.
+PASS Gasse: (409−200)/100 = 2,09 m; rechts des Südblocks 2,58 m bis Ostwand. Maßpfeil endet an beiden Plattenfronten.
+PASS Funktionen/Fläche: Kochfeld, Spüle, Kühlen beschriftet; 1,80×0,60+0,70×0,45=1,395≈1,40 m² freie Platte, ohne Geräte/Hochschränke.
+PASS Lesbarkeit: finaler Render angesehen; Legende außerhalb Türbogen, Maße/Quelle/Annahme lesbar, Modul-/Türlabels ohne Kollision.
+PASS Ehrlichkeit: Entwurf · Anschlüsse/Brüstung ungeprüft; kurze zweite Zeile und geringe Reserven in v2.txt ausdrücklich als Nachteil; keine Montageplanung.
+Änderungsprotokoll: 30.11.2026, apply_patch: v2.svg/v2.txt/scratchpad/sicht-v2.txt angelegt; SVG-Legende und Maßpfeil sichtbar korrigiert; Renderbefehl oben erneut ausgeführt.
+Nachtrag 30.11.2026: Frühere Türabnahme überholt; Original-SVG zeigt Osttür in Küche und Südtür rechts angeschlagen. v2.svg/v2.txt mit apply_patch berichtigt; rsvg-convert -w 1200 v2.svg -o scratchpad/v2.png erneut ausgeführt, Vorschau angesehen.
+PASS Gegenprobe nach Korrektur: Ostbogen links der Ostwand, Südbogen mit rechtem Anschlag; beide schwenkfrei, Labels/Quelle lesbar; Südblock und freie Fläche unverändert.

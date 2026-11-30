@@ -1,0 +1,15 @@
+Unabhängige QM v3 · 30.11.2026 · Endergebnis PASS als Konzept nach Türkorrektur durch anderen Agenten; historische Erstbefunde unten behoben, keine Montagefreigabe.
+Gelesen: vertrag.md, v3.svg/v3.txt, sicht-v3.txt und Original /home/kev/wissen/immobilien/gaiberg-hauptstr-122/bauplan/gaiberg122_eg.svg; Originalvorschau scratchpad/original.png angesehen.
+Ausgeführt: rsvg-convert -w 1200 v3.svg -o scratchpad/qm-v3.png; eigene Vorschau mit view_image angesehen.
+PASS Grundmaß/Fenster: 4,24×3,14 m, Kontur (150,140)..(574,454), Nordfenster lokal x1,32..3,00 m; keine weiteren Öffnungen erfunden.
+PASS Öffnungspositionen: West y2,17..3,08, Süd x1,72..2,56, Ost y1,99..2,90 m stimmen mit Original überein.
+PASS Osttürschwenk nach Korrektur: Original polyline (118,66)→(108.9,66), öffnet in Küche; finales v3 M574 339 H483 mit Bogen nach innen entspricht Original. Historischer FAIL: Erststand zeichnete zum Flur.
+PASS Südanschlag nach Korrektur: Original rechter Anschlag lokal x2,56 m (polyline x101.2,y78.7..87.1); finales v3 M406 454 V538, Bogen von links nach rechts unten, entspricht Original. Historischer FAIL: Erststand linker Anschlag.
+PASS Möbelschwenkfreiheit trotz Darstellungsfehler: Westmöbelende y2,05 hält 0,12 m vor Hülle y2,17; tatsächlicher Ostschwenk x3,33..4,24/y1,99..2,90 trifft keine Möbel; Südschwenk außerhalb Küche.
+PASS Konzept/Möbel: angeschlossenes U mit 1,20×0,40-m-Flügel ausdrücklich flaches Sondermaß, kein volltiefes U; West 60+45 cm, Nord sieben 60er, zwei Ecken nicht als freie Platte gerechnet.
+PASS Wege: Nord bis Flügel 1,65−0,60=1,05 m, Südquerweg 3,14−2,05=1,09 m, östlich Spitze 4,24−1,80=2,44 m; Wohnzugang über östliche Spitze frei. Offene Geräte/Auszüge ausdrücklich als Einschränkung benannt.
+PASS Funktionen/Rechnung: Kochfeld, Spüle*, Kühlen markiert; 1,20×0,60+1,05×0,60+1,20×0,40=1,83 m² freie Platte, ohne beide Ecken/Spüle/Kochfeld/Hochschränke; Stauraumzählung plausibel.
+PASS Annahmen/Lesbarkeit: Anschlüsse/Brüstung ungeprüft, Spüle am Fenster Annahme, Sondertiefe offen, keine Sitzplätze; Titel, Maße, Quelle, Legende und Warntext lesbar, keine Text-/Bogenskollision in eigener Vorschau.
+PASS Iteration als gelesen belegt: sicht-v3.txt dokumentiert Verlegung der Legende/Warnung unter Türbogen, finale Vorschau passt dazu; Erstbild nicht unabhängig rekonstruiert.
+PASS Gegenprobe Endstand: korrigierten Vertrag/v3.svg/v3.txt gelesen, finale eigene qm-v3.png erneut gerendert und angesehen; Südmaßtext endet über Wand, alle Türbögen frei und korrekt; tatsächlich offene Osttür lässt 3,33−1,80=1,53 m zur Flügelspitze.
+Änderungsprotokoll: apply_patch erzeugte/aktualisierte scratchpad/qm-v3.txt; rsvg-convert erzeugte scratchpad/qm-v3.png vor/nach Fremdkorrektur; keine Entwurfs-/Bestandsdateien durch Prüfer geändert.

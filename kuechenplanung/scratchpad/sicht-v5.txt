@@ -1,0 +1,15 @@
+Gelesen: vertrag.md vollständig, v1.svg/v1.txt als Darstellungsreferenz, Originalquelle gaiberg122_eg.svg; Originalbild scratchpad/original.png gesehen.
+Ausgeführt: apply_patch erzeugte v5.svg/v5.txt; rsvg-convert -w 1200 v5.svg -o scratchpad/v5.png vor und nach sichtbarer Iteration.
+Iteration: erster Render FAIL – Maßpfeil kreuzte Label Kühlen; Pfeil auf x=430 verschoben, Tiefenlabel nach links. Zusätzlich Originalkorrektur: Osttür nach innen/oben angeschlagen und Südtür außen rechts angeschlagen. Zweiter Render angesehen: PASS.
+PASS Grundmaß: Küchenkontur (150,140)–(574,454) entspricht 4,24 × 3,14 m bei 100 px/m; Vergleich mit Original.
+PASS Fenster: Nord x=1,32–3,00 m blau, 1,68 m breit; keine Hochschränke im Fensterbereich.
+PASS Öffnungen: West y=2,17–3,08 m, Süd x=1,72–2,56 m, Ost y=1,99–2,90 m unverändert; keine zusätzliche Wand oder Tür erfunden.
+PASS Schwenk: West nach innen, Ost nach innen/oben angeschlagen, Süd nach außen/rechts angeschlagen; alle drei Schwenkbereiche möbelfrei.
+PASS Möbel/Gasse: sieben 60er Nordmodule, 60 cm tief; Nordfront bis Südwand 2,54 m, sichtbar bemaßt; 4 cm Rest im Nordosten nur Entwurf.
+PASS Funktionen: Kochfeld, Spüle*, Kühlen und Vorrat vorhanden und lesbar; * Spülenlage Entwurfsannahme.
+PASS optionale Erweiterung: Südwand samt Bestandsöffnung bleibt vollständig sichtbar; breitere Öffnung ausschließlich Textoption ohne festgelegte Breite, Statik offen.
+PASS Wohnraumschema: Möbel unterhalb/rechts der Küche, außerhalb des gezeichneten Südtürschwenks; ausdrücklich ohne Maßstab, Lage und Wege nicht vermessen. Keine tatsächliche Wohnzimmer-Gassenbreite behauptet.
+PASS Flächenrechnung: Küche 1,80×0,60=1,08 m²; Wohnkommode bedingt 1,80×0,60=1,08 m²; bedingt insgesamt 2,16 m²; Geräte/Hochschränke nicht gerechnet.
+PASS Lesbarkeit: finaler Render gesehen; Tiefenpfeil frei von Geräte-/Tiefenlabels, Schemakennzeichnung/Legende/Quelle lesbar; Türbögen ohne Textkollision.
+PASS Grenzen: Entwurf · Anschlüsse/Brüstung ungeprüft; zusätzliche Wohnfläche/Bauprüfung, nicht nachgewiesener Stellplatz und ungemessene Wohnraumwege in v5.txt benannt.
+Änderungsprotokoll: 30.11.2026, apply_patch: v5.svg/v5.txt/scratchpad/sicht-v5.txt angelegt; Maßpfeil und Türbögen korrigiert; Renderbefehl oben erneut ausgeführt.

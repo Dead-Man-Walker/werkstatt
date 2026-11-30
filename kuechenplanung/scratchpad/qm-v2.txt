@@ -1,0 +1,12 @@
+Unabhängige QM v2 Endstand · 30.11.2026 · PASS als Konzept; Erst-FAIL Türdarstellung durch andere Instanz behoben und unabhängig nachgeprüft.
+Gelesen: vertrag.md, v2.svg/v2.txt, sicht-v2.txt, Original gaiberg122_eg.svg; Originalvorschau original.png angesehen. Keine v2-Entwurfsdatei selbst geändert.
+Ausgeführt: rsvg-convert -w 1200 v2.svg -o scratchpad/qm-v2.png; eigenes Endrender angesehen.
+PASS Originalbeleg: Ostblatt Original (118,66)→(108.9,66), Bogen bis (118,75.1), innen/oben; Südblatt Original (101.2,78.7)→(101.2,87.1), außen/rechts. Beide im Endentwurf korrekt.
+PASS Grundmaß/Fenster: 424×314 px ab (150,140)=4,24×3,14 m; Fenster lokal x=1,32..3,00 m blau.
+PASS Zugänge: West y=2,17..3,08, Süd x=1,72..2,56, Ost y=1,99..2,90 m; übrige Kontur unverändert, kein Nebenraum einbezogen.
+PASS Schwenke: Westhülle x≤0,91 m, Südblock ab x=0,96 m, 5 cm Abstand. Südblock endet x=1,66 m, 6 cm vor Südtür. Innen-Ostschwenk x=3,33..4,24/y=1,99..2,90 m möbelfrei.
+PASS Möbel/Gassen: Nord sieben 60er à 0,60 m Tiefe/4 cm Rest; Südblock 0,70×0,45 m Sondermaß ausdrücklich, keine vollwertige zweite Hauptzeile behauptet. Gasse 2,69−0,60=2,09 m; rechts 4,24−1,66=2,58 m bis Wand.
+PASS Rechnung/Funktion: 1,80×0,60+0,70×0,45=1,395≈1,40 m² ohne Spüle/Kochfeld/Hochschränke; Funktionen bezeichnet; Stauraum fünf Unterschränke plus flacher 70er und zwei Hochschränke plausibel.
+PASS Annahmen: geringe Reserven/Sondermaß als Grenze, Türverbreiterung unbestimmt, Anschlüsse/Brüstung ungeprüft, Spüle nur Annahme.
+PASS Rendering/Iteration: eigenes Endbild lesbar, drei korrekte Bögen ohne Textkollision; sicht-v2.txt belegt verlegte Legende/verlängerten Maßpfeil und erneutes Rendering; Erstbild nicht unabhängig rekonstruiert.
+Grenze: 5/6-cm-Reserven nur Konzept; tatsächliche Zargen/Beschläge aufmessen. Keine Montagefreigabe. Prüfbericht mit apply_patch aktualisiert.

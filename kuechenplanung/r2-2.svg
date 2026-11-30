@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect width="900" height="650" fill="#faf9f6"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="55" font-size="26" font-weight="bold" fill="#23302c">R2 · 2 · Zwei Zeilen + Ostspüle</text>
+<text x="42" y="82" font-size="15" font-weight="normal" fill="#23302c">Heizkörper berücksichtigt · Spüle aus Fensterzone verlegt</text>
+<text x="150" y="117" font-size="14" font-weight="normal" fill="#23302c">4,24 m licht</text>
+<text x="65" y="300" font-size="14" fill="#23302c" transform="rotate(-90 65 300)">3,14 m licht</text>
+<rect x="272" y="140" width="190" height="60" fill="#f5e9df" stroke="#b68666" stroke-dasharray="4 3"/>
+<rect x="297" y="148" width="138" height="12" rx="3" fill="#d7bda8"/>
+<text x="279" y="179" font-size="11" font-weight="normal" fill="#23302c">Heizkörper · Maße offen</text>
+<text x="289" y="194" font-size="10" font-weight="normal" fill="#23302c">Reserve: keine Möbel</text>
+<rect x="150" y="140" width="60" height="60" fill="#a4c9a6" stroke="#987e56" stroke-width="1.5"/>
+<rect x="210" y="140" width="60" height="60" fill="#e5d4b3" stroke="#987e56" stroke-width="1.5"/>
+<rect x="464" y="140" width="50" height="60" fill="#d1b992" stroke="#987e56" stroke-width="1.5"/>
+<rect x="514" y="140" width="60" height="60" fill="#d1b992" stroke="#987e56" stroke-width="1.5"/>
+<rect x="514" y="200" width="60" height="60" fill="#e5d4b3" stroke="#987e56" stroke-width="1.5"/>
+<rect x="514" y="260" width="60" height="60" fill="#a4c9a6" stroke="#987e56" stroke-width="1.5"/>
+<rect x="246" y="409" width="70" height="45" fill="#a4c9a6" stroke="#987e56" stroke-width="1.5"/>
+<text x="252" y="435" font-size="11" font-weight="normal" fill="#23302c">70 × 45</text>
+<g fill="none" stroke="#343e39" stroke-width="2"><circle cx="240" cy="170" r="14"/><circle cx="240" cy="170" r="7"/>
+<rect x="527" y="213" width="34" height="34" rx="7"/></g>
+<g fill="none" stroke="#323b38" stroke-width="8" stroke-linecap="square"><path d="M150 140 H282 M450 140 H574 M150 140 V357 M150 448 V454 M150 454 H322 M406 454 H574 M574 140 V339 M574 430 V454"/></g>
+<line x1="282" y1="140" x2="450" y2="140" stroke="#4f9bc3" stroke-width="8"/>
+<g fill="none" stroke="#687d80" stroke-width="2" stroke-dasharray="5 5"><path d="M150 448 H241 M150 357 A91 91 0 0 1 241 448"/><path d="M406 454 V538 M322 454 A84 84 0 0 0 406 538"/><path d="M574 339 H483 M574 430 A91 91 0 0 1 483 339"/></g>
+<text x="315" y="133" font-size="12" font-weight="normal" fill="#2c759b">Fenster 1,68 m</text>
+<text x="212" y="220" font-size="12" font-weight="normal" fill="#23302c">Kochfeld</text>
+<text x="470" y="172" font-size="9" font-weight="normal" fill="#23302c">Vorrat 50</text>
+<text x="520" y="172" font-size="10" font-weight="normal" fill="#23302c">Kühlen</text>
+<text x="455" y="240" font-size="12" font-weight="normal" fill="#23302c">Spüle*</text>
+<text x="70" y="470" font-size="12" font-weight="normal" fill="#23302c">Treppe</text>
+<text x="325" y="561" font-size="12" font-weight="normal" fill="#23302c">Wohnen</text>
+<text x="605" y="461" font-size="12" font-weight="normal" fill="#23302c">Flur</text>
+<text x="280" y="307" font-size="13" font-weight="normal" fill="#23302c">2,09 m Arbeitsgasse</text>
+<text x="275" y="328" font-size="11" font-weight="normal" fill="#23302c">Nordfront bis Südblock</text>
+<text x="610" y="160" font-size="15" font-weight="bold" fill="#23302c">Entwurfsmaße / Grenzen</text>
+<text x="610" y="186" font-size="12" font-weight="normal" fill="#23302c">Nord unterbrochen + Südblock</text>
+<text x="610" y="208" font-size="12" font-weight="normal" fill="#23302c">Ostspüle mit 0,60 m Ablage</text>
+<text x="610" y="230" font-size="12" font-weight="normal" fill="#23302c">= ca. 1,04 m² freie Platte</text>
+<text x="610" y="252" font-size="12" font-weight="normal" fill="#23302c">Südblock nur 70 × 45 cm.</text>
+<text x="610" y="274" font-size="12" font-weight="normal" fill="#23302c">Türreserven nur 5 / 6 cm.</text>
+<text x="610" y="314" font-size="12" font-weight="bold" fill="#23302c">Reserve 1,90 × 0,60 m:</text>
+<text x="610" y="335" font-size="12" font-weight="normal" fill="#23302c">x=1,22–3,12 m frei.</text>
+<text x="610" y="356" font-size="12" font-weight="normal" fill="#23302c">Kein Heizkörper-Aufmaß.</text>
+<text x="610" y="377" font-size="12" font-weight="normal" fill="#23302c">Tatsächliche Breite kann</text>
+<text x="610" y="398" font-size="12" font-weight="normal" fill="#23302c">größer sein → aufmessen.</text>
+<text x="610" y="500" font-size="12" font-weight="normal" fill="#23302c">Grün: freie Platte</text>
+<text x="610" y="520" font-size="12" font-weight="normal" fill="#23302c">Beige: Möbel/Geräte</text>
+<text x="610" y="540" font-size="12" font-weight="normal" fill="#23302c">Rosé: freie Entwurfsreserve</text>
+<text x="42" y="604" font-size="14" font-weight="bold" fill="#23302c">Entwurf · Anschlüsse/Brüstung ungeprüft</text>
+<text x="42" y="628" font-size="10" font-weight="normal" fill="#23302c">Quelle: gaiberg122_eg.svg (02.11.2026), Raum ③; Heizkörper: User-Angabe 30.11.2026; * Spüle neu, Anschluss offen.</text>
+</g></svg>

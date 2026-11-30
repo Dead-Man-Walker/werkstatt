@@ -1,0 +1,15 @@
+R2 · 2: Zwei Zeilen + Ostspüle; Konzeptrevision mit unterbrochener Nordzeile, keine Montageplanung.
+Bestand: Küche 4,24 × 3,14 m, Fenster x=1,32–3,00 m und drei Türen wie Original; Koordinaten x links, y oben, Meter.
+Heizkörper laut User unter Fenster; Maße/Ventil unbekannt. Reserve x=1,22–3,12/y=0–0,60 komplett frei von Möbeln, Platte, Spüle/Geräten und Hängeschränken.
+Reserve 1,90 × 0,60 m ist Entwurfsannahme, kein Heizkörpermaß/Herstellerabstand; tatsächlicher Heizkörper kann breiter sein, Aufmaß zwingend.
+Nordwest x=0,60–1,20/y=0–0,60: 60er Kochfeld. Nordost x=3,14–3,64: 50er Vorrats-Hochschrank; x=3,64–4,24: 60er Kühlen, jeweils 0,60 m tief.
+Nordost beginnt 0,02 m östlich der Reserve; dies ist eine Konzeptreserve, tatsächliche Seiten-/Montageabstände offen.
+Nordwest x=0–0,60/y=0–0,60: 60er freie Platte. Ost x=3,64–4,24/y=0,60–1,20: 60er Spüle; y=1,20–1,80: 60er freie Platte, Anschlusslage nur Entwurf.
+Südblock x=0,96–1,66/y=2,69–3,14: 0,70 × 0,45 m freie Platte, flacher Sondermaß-Unterschrank; keine Insel.
+Freie Platte: Nord 0,60×0,60 + Ost 0,60×0,60 + Süd 0,70×0,45 = 1,035 ≈ 1,04 m² ohne Spüle/Kochfeld/Hochschränke.
+Stauraum: vier 60er Unterschränke inklusive Spüle/Kochfeld, flacher 70er Südblock, 50er Vorrat und 60er Kühlen; weniger Nord-Stauraum durch Heizkörper.
+Wege: Nordfront bis Südblock 2,69−0,60=2,09 m; rechts des Blocks bis Ostfront 3,64−1,66=1,98 m; nur 5 cm neben Westschwenk und 6 cm vor Südöffnung.
+Türfreiheit: Westhülle x=0–0,91/y=2,17–3,08 und Osthülle x=3,33–4,24/y=1,99–2,90 möbelfrei; Ost oben nach innen, Süd rechts nach außen angeschlagen.
+Stil/Vorteil: helle, ruhige Fronten; Fenster und Heizkörper bleiben zugänglich, Grundidee erhalten. Keine Heizkörperversetzung oder Verkleidung geplant.
+Nachteile: weniger feste Arbeits-/Stauraumfläche, keine durchgehende Nordplatte; neue Spülenlage verlangt Leitungsprüfung; bei Flügel/Tisch offene Geräte und Engstellen beachten.
+Abhängigkeiten: Heizkörper inklusive Ventil/Abständen, Fensterflügel/Brüstung, Anschlüsse, Geräteöffnungen und Beschläge aufmessen; keine belegte Verbesserung gegenüber heutiger Küche.

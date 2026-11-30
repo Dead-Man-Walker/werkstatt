@@ -1,0 +1,15 @@
+Idee: L-Küche entlang Nord- und Westwand; Mitte und alle drei Bestandszugänge frei.
+Raum: 4,24 × 3,14 m licht; Koordinaten x von links, y von oben; alle folgenden Möbelmaße Entwurf.
+Nord x=0,00–0,60 m: Eckunterschrank/Arbeitsplatte, wegen Eckzugriff nicht als freie Platte gerechnet.
+Nord x=0,60–1,20 m: 60er Kochfeld-Unterschrank; x=1,20–1,80 m: 60er freie Platte.
+Nord x=1,80–2,40 m: 60er Spülen-Unterschrank am Fenster (Annahme); x=2,40–3,00 m: 60er freie Platte.
+Nordost x=3,00–3,60 m: 60er Kühl-Hochschrank; x=3,60–4,20 m: 60er Vorrats-Hochschrank; 0,04 m Rest zur Ostwand.
+West y=0,60–1,80 m: zwei 60er Unterschränke mit freier Platte, 0,60 m tief; endet 0,37 m vor dem Türbeginn bei y=2,17 m.
+Freie Platte: Nord 1,20 × 0,60 + West 1,20 × 0,60 = ca. 1,44 m²; Eckzone, Spüle, Kochfeld, Hochschränke nicht gerechnet.
+Stauraum: sechs 60er Unterschränke einschließlich Spüle/Kochfeld, ein Eckunterschrank, zwei 60er Hochschränke; Innenaufteilung offen.
+Wege: vor Nordzeile bis Südwand 2,54 m, vor Westzeile bis Ostwand 3,64 m; westlicher Türschwenk x=0,00–0,91 m/y=2,17–3,08 m bleibt frei.
+Bestandstüren nach Original: Ost öffnet in Küche, Schwenkhülle x=3,33–4,24 m/y=1,99–2,90 m frei; Südtür rechts bei x=2,56 m angeschlagen, öffnet ins Wohnen.
+Stil: ruhige helle Fronten, durchgehende Arbeitsplatte; Material/Farbe Entwurf.
+Vorteile: viel freie Mitte, Arbeitszonen nahe beieinander, Kühl- und Vorratshochschränke außerhalb des Fensters.
+Nachteile: Eckschrank schwerer zugänglich; Spüle und Kochfeld benötigen geprüfte Leitungs-/Abluftführung.
+Abhängigkeiten: Anschlüsse, Brüstung, Heizkörper, Fensterflügel, Türanschläge und Bestandseinrichtung vor Ausführung aufmessen; keine Montageplanung.

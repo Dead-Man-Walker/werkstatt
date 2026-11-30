@@ -1,0 +1,16 @@
+Sichtprüfung v4 · 30.11.2026 · ausgeführt: scratchpad/original.png und zweimal scratchpad/v4.png angesehen; Vergleich mit Originalgrundriss und vertrag.md.
+PASS Grundmaß: Raum ③ im Original 4,24 × 3,14 m; SVG-Kontur (150,140) bis (574,454), 100 px/m.
+PASS Fenster: Nord x=1,32–3,00 m; SVG (282,140) bis (450,140), blau, ohne ergänzte Öffnungen.
+PASS Westtür: y=2,17–3,08 m, in Küche öffnend; Schwenkhülle bis x=0,91 m bleibt frei.
+FAIL überholter Erststand: Südtür links und Osttür zum Flur gezeichnet; ursprünglicher Vertragsfehler nach Original-SVG korrigiert.
+PASS Südtür korrigiert: x=1,72–2,56 m, rechts angeschlagen ins Wohnen öffnend; keine Verbreiterung dargestellt.
+PASS Osttür korrigiert: y=1,99–2,90 m, oben angeschlagen IN Küche; Schwenkhülle x=3,33–4,24/y=1,99–2,90 m frei; Ostwand sonst geschlossen; Nebenraum nicht einbezogen.
+PASS Möbel: Nord sieben 60er Module, 0,60 m tief, 0,04 m Rest; Tisch 1,20 × 0,60 m ohne Anschlüsse, kein Sitzplatz.
+PASS Gassen: N1,00/S0,94/W1,25/O1,79 m bis Wand bei geschlossener Tür; Westmaß bis Wand. Bei 90° offenem Ostblatt Rest zwischen Tisch und Blattspitze 3,33−2,45=0,88 m; in TXT/SVG explizit ergänzt.
+PASS Funktion: Kochfeld, Spüle, Kühlen, Vorrat sichtbar; freie Platte rechnerisch 3×0,60×0,60+1,20×0,60=1,80 m², ohne Geräte/Spüle/Hochschränke.
+PASS Annahmen: Spüle am Fenster ausdrücklich Annahme; Anschlüsse/Brüstung ungeprüft; keine Anschluss-, Bau- oder Montagefreigabe.
+FAIL Erstbild: östlicher Türbogen überlagerte rechte Erläuterungen bei y=339–388; Maße mit verkürzten Linien unnötig missverständlich.
+PASS sichtbare Iteration: drei Erläuterungen nach y=490/512/534 verlegt; Maßlinien an tatsächliche Bezugskanten verlängert; erneut gerendert und angesehen, keine Text-/Türbogenüberlagerung.
+PASS Lesbarkeit: Titel, Funktionen, vier Gassen, Türziele, Annahmen und Quelle im finalen Rendering lesbar; Türschwenke vollständig sichtbar.
+Änderungsprotokoll: apply_patch erzeugte v4.svg/v4.txt und diese Sichtprüfung; rsvg-convert -w 1200 v4.svg -o scratchpad/v4.png zweimal ausgeführt, finale Vorschau nach Sichtkorrektur.
+Ausgeführt nach Bestandskorrektur: apply_patch korrigierte Türpfade v4.svg, Türtexte v4.txt und ergänzte SVG-Hinweis 0,88 m; rsvg-convert -w 1200 v4.svg -o scratchpad/v4.png, finale view_image-Sichtung: beide korrigierten Bögen lesbar, kein Möbel im Schwenk.

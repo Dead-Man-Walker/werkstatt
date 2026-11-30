@@ -2,6 +2,8 @@
 
 Private Projekte (Möbelbau, Basteln, Planungen), ein Ordner je Projekt. Sync über `/basesync`.
 
+- [kuechenplanung](kuechenplanung/README.md) — Aktuell R2-1..5 mit freier Heizkörperzone, Browseransicht/Übersicht und unabhängiger Konzept-QM PASS; alte v1–v5 historisch, Auswahl/Aufmaß offen
+
 - [kupferspuele](kupferspuele/README.md) — Gehämmerte Kupferspüle innen ca. 600 × 440 × 150 mm, Textentwurf v3 mit drei Bodenvarianten; Variantenwahl/Abwicklung/Ablaufprodukt offen, Zeichnungen v1 historisch
 
 - [spiegelregal](spiegelregal/README.md) — Wandspiegel mit Regalspalte und Tür fürs Bad, Fertigungszeichnung v4 (Spiegel im Falz), Oberfläche Beize offen
